@@ -2,15 +2,15 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  /* Cool slate palette — no warm tones */
-  --c-bg: #f8fafc;
-  --c-text: #0f172a;
-  --c-text-muted: #64748b;
-  --c-accent: #0891b2;
-  --c-accent-hover: #0e7490;
-  --c-border: #e2e8f0;
+  /* Notebook palette, shared by every page — neutral greys with a teal tint */
+  --c-bg: #fbfcfc;
+  --c-text: #242b2d;
+  --c-text-muted: #596568;
+  --c-accent: #226667;
+  --c-accent-hover: var(--c-accent);
+  --c-border: #dfe5e5;
   --c-surface: #ffffff;
-  --c-code-bg: #f1f5f9;
+  --c-code-bg: #f0f4f4;
 
   /* Topic colors */
   --topic-energy: #0d9488;
@@ -40,14 +40,13 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --c-bg: #0f172a;
-    --c-text: #e2e8f0;
-    --c-text-muted: #94a3b8;
-    --c-accent: #22d3ee;
-    --c-accent-hover: #67e8f9;
-    --c-border: #1e293b;
-    --c-surface: #1e293b;
-    --c-code-bg: #1e293b;
+    --c-bg: #182022;
+    --c-text: #e6ebeb;
+    --c-text-muted: #b1bdbf;
+    --c-accent: #89cecb;
+    --c-border: #2f3b3e;
+    --c-surface: #222c2f;
+    --c-code-bg: #222c2f;
 
     /* Topic colors — brighter for dark bg */
     --topic-energy: #2dd4bf;
@@ -112,22 +111,7 @@ a:hover { color: var(--c-accent-hover); text-decoration: underline; }
 /* ===== Main content ===== */
 main { flex: 1; padding: 2rem 0; }
 
-/* ===== Notebook — homepage and section indexes ===== */
-body.notebook {
-  --c-bg: #fbfcfc;
-  --c-text: #242b2d;
-  --c-text-muted: #596568;
-  --c-accent: #226667;
-  --c-accent-hover: var(--c-accent);
-}
-@media (prefers-color-scheme: dark) {
-  body.notebook {
-    --c-bg: #182022;
-    --c-text: #e6ebeb;
-    --c-text-muted: #b1bdbf;
-    --c-accent: #89cecb;
-  }
-}
+/* ===== Notebook layout — homepage and section indexes (colors live in :root) ===== */
 .notebook .container {
   max-width: 680px;
   width: calc(100% - 2.5rem);
